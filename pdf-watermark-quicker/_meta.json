@@ -1,0 +1,38 @@
+{
+  "skill_id": "pdf-watermark-quicker",
+  "name": "PDF去水印 Quicker动作",
+  "description": "把 PDF 去水印能力封装为 Quicker 可调用/可分享动作，并支持脱离 Quicker 的 CLI/库/右键形态：检测/去除/组合三件套 + 通用 bat 启动器 + 可导入原生 JSON 生成器 + 独立 CLI 与库入口。核心算法见 pdf-watermark-removal skill。",
+  "version": "1.1.1",
+  "author": "WorkBuddy",
+  "triggers": [
+    "pdf去水印 quicker",
+    "quicker 去水印动作",
+    "pdf水印 quicker动作",
+    "quicker pdf watermark",
+    "生成去水印 quicker动作",
+    "去水印动作 json",
+    "pdf去水印 cli",
+    "去水印 脱离quicker"
+  ],
+  "requires": {
+    "bins": ["python3"],
+    "pip": ["PyMuPDF", "numpy", "scipy", "Pillow"]
+  },
+  "entry_points": [
+    "scripts/quicker_pdf_detect.py",
+    "scripts/quicker_pdf_remove.py",
+    "scripts/quicker_pdf_combo.py",
+    "scripts/gen_quicker_import.py",
+    "scripts/pdf_watermark_cli.py"
+  ],
+  "keywords": [
+    "pdf",
+    "watermark",
+    "quicker",
+    "去水印",
+    "quicker动作",
+    "右键自动化",
+    "cli",
+    "form xobject"
+  ]
+}

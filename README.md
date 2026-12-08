@@ -7,6 +7,7 @@
 | Skill | 说明 | 路径 |
 | --- | --- | --- |
 | **pdf-watermark-removal** | PDF 去水印工具：支持灰色斜向平铺水印与彩色水印；分层型无损删除、扫描型像素法去灰；输出体积受控（≤ 源文件 1.5 倍） | [pdf-watermark-removal/](pdf-watermark-removal/) |
+| **pdf-watermark-quicker** | PDF 去水印 Quicker/CLI 封装：检测/去除/组合三件套 + 可导入原生动作 JSON + 脱离 Quicker 的 CLI/库/右键「发送到」三形态；核心算法无损删 Form XObject，扫描件像素法兜底，v1.1.1 修复短首页误判栅格化 | [pdf-watermark-quicker/](pdf-watermark-quicker/) |（需 Python + PyMuPDF 等） |
 | **caixin-weekly** | 财新周刊整期归档：抓取最新一期全部文章全文（含分页长文、题图、导语、图说），清洗后生成单文件 Markdown 合订本 `[财新周刊]YYYY.NN.md`；六步流程含交付前自动校验，支持 Kimi / Claude Code / Codex 三平台 | [caixin-weekly/](caixin-weekly/) |（需登录财新订阅账号）
 
 ## 使用方式
